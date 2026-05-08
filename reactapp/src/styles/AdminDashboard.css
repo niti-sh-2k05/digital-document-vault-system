@@ -1,0 +1,288 @@
+.admin-dashboard-content {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0b0f1a, #111b2c, #15263f);
+    color: #e0f0ff;
+    padding: 2.5rem 3rem;
+    display: flex;
+    flex-direction: column;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    transition: filter 0.3s ease;
+}
+
+
+.admin-dashboard-content.blurred {
+    filter: blur(8px);
+    pointer-events: none;
+    user-select: none;
+}
+
+/* Header */
+.admin-header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.admin-header h1 {
+    font-size: 2.5rem;
+    color: #66b2ff;
+    margin-bottom: 0.4rem;
+    font-weight: 600;
+}
+
+.admin-header p {
+    font-size: 1rem;
+    color: #9ecfff;
+    margin-bottom: 2rem;
+}
+
+
+.admin-logout-btn {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    background: linear-gradient(90deg, #007acc, #005fa3);
+    border: none;
+    padding: 10px 22px;
+    color: white;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.admin-logout-btn:hover {
+    transform: scale(1.05);
+}
+
+/* Stats Cards */
+.admin-stats {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-bottom: 3rem;
+    flex-wrap: wrap;
+}
+
+.stat-card {
+    background: linear-gradient(135deg, rgba(0, 122, 204, 0.2), rgba(0, 80, 150, 0.2));
+    border-radius: 16px;
+    padding: 1.8rem 2.2rem;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0, 80, 150, 0.2);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0, 122, 204, 0.4);
+}
+
+.stat-card h2 {
+    font-size: 2rem;
+    color: #a0d4ff;
+    margin-bottom: 0.4rem;
+    font-weight: 600;
+}
+
+.stat-card p {
+    font-size: 0.95rem;
+    color: #c0e4ff;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+/* Users Table */
+.users-title {
+    margin: 0 auto 1rem;
+    text-align: center;
+    font-size: 1.4rem;
+    color: #88c0ff;
+}
+
+.user-table {
+    width: 80%;
+    margin: 0 auto 2rem;
+    border-collapse: collapse;
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 0 12px rgba(50, 100, 255, 0.2);
+}
+
+.user-table th,
+.user-table td {
+    padding: 1rem;
+    text-align: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.user-table th {
+    font-weight: 600;
+    color: #ffffff;
+    background-color: #005fa3;
+}
+
+.user-table td {
+    font-weight: 500;
+    color: #e0f0ff;
+    background-color: #0b1b33;
+}
+
+.user-table tr:hover {
+    background: rgba(102, 178, 255, 0.1);
+    cursor: pointer;
+}
+
+/* Secret Key Modal */
+.secret-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.7);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10000;
+    backdrop-filter: blur(4px);
+}
+
+.secret-box {
+    background: #0f1b33;
+    padding: 2.5rem 3rem;
+    border-radius: 14px;
+    box-shadow: 0 0 25px rgba(0, 122, 204, 0.3);
+    text-align: center;
+    color: #e0f0ff;
+    z-index: 10001;
+}
+
+.secret-box h2 {
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+    font-weight: 600;
+    color: #66b2ff;
+}
+
+.secret-box p {
+    font-size: 1rem;
+    margin-bottom: 15px;
+    color: #9ecfff;
+}
+
+.secret-box input {
+    width: 100%;
+    padding: 0.9rem;
+    margin: 1rem 0;
+    border-radius: 6px;
+    border: 1px solid #66b2ff;
+    background: #0a1b33;
+    color: #e0f0ff;
+    font-size: 1rem;
+    text-align: center;
+}
+
+.secret-box button {
+    background: #007acc;
+    border: none;
+    padding: 0.7rem 1.6rem;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.secret-box button:hover {
+    background: #005fa3;
+}
+
+/* Footer */
+.admin-footer {
+    text-align: center;
+    margin-top: auto;
+    padding-top: 2rem;
+    color: #aac9ff;
+    font-size: 0.9rem;
+}
+
+/* Toast notifications always on top */
+.Toastify__toast-container {
+    z-index: 11000 !important;
+}
+
+/* Container for progress cards */
+.progress-container {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    margin-bottom: 3rem;
+    flex-wrap: wrap;
+}
+
+/* Base round card style */
+.progress-container .stat-card1 {
+    position: relative;
+    background: linear-gradient(135deg, rgba(0, 122, 204, 0.1), rgba(0, 80, 150, 0.1));
+    border-radius: 50%;
+    width: 200px;
+    height: 200px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 10px 25px rgba(0, 80, 150, 0.2);
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.progress-container .stat-card1:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0, 122, 204, 0.4);
+}
+
+/* Text on card */
+.progress-container .stat-card1 h2 {
+    font-size: 2rem;
+    color: #a0d4ff;
+    margin-bottom: 0.3rem;
+    font-weight: 600;
+    z-index: 1;
+}
+
+.progress-container .stat-card1 p {
+    font-size: 1rem;
+    color: #c0e4ff;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    z-index: 1;
+}
+
+/* Fan spinning card */
+.progress-container .stat-card1.fan-card .fan-circle {
+    position: absolute;
+    top: -25%;
+    left: -25%;
+    width: 250%;
+    height: 250%;
+    background: conic-gradient(from 0deg, #fafbfb, #266fe5, #c2ecf1);
+    border-radius: 50%;
+    animation: spin 2s linear infinite;
+    z-index: 0;
+    opacity: 0.3;
+}
+
+/* Spin animation */
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+/* Specific adjustments for static Space Used card */
+.progress-container .stat-card1.space-card {
+    background: linear-gradient(135deg, rgba(0, 122, 204, 0.2), rgba(0, 80, 150, 0.2));
+}

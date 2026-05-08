@@ -1,0 +1,21 @@
+.typing-text {
+    font-weight: 600;
+    font-size: 2.5rem;
+    color: #dff2ff;
+    white-space: nowrap;
+}
+
+.cursor {
+    display: inline-block;
+    width: 3px;
+    height: 1em;
+    background-color: #dff2ff;
+    margin-left: 4px;
+    animation: blink 1s step-end infinite;
+}
+
+@keyframes blink {
+    50% {
+        opacity: 0;
+    }
+}
